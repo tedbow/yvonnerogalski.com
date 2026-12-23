@@ -89,6 +89,12 @@ Changes go live by committing to `main` and pushing. GitHub Pages redeploys
 automatically, usually within a minute or two. There is no staging site — a push
 is a publish, so preview the change first and say so plainly before pushing.
 
+If the GitHub CLI (`gh`) is installed and signed in, use it after a push to check that
+the GitHub Pages build for that commit succeeded, then look at the live site:
+`gh api repos/{owner}/{repo}/pages/builds/latest`. It's optional: without it, just
+check the live site, and don't ask the user to install it. The repo is public, so don't
+open pull requests or issues, or post comments, unless the user asks.
+
 ## Drafts
 
 Work that needs review or isn't finished goes in a draft: its own branch, pushed to
