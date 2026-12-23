@@ -105,7 +105,11 @@ With a non-technical user, say "draft" and "live version", never "branch" or "me
   others to see; tell the user it is saved but not live. The repo is public, so don't
   put anything private in a draft.
 - **Unrelated requests:** if the user asks for something that isn't part of the open
-  draft, save the draft and go back to `main` first.
+  draft, save the draft and go back to `main` first. Tell them before you switch, for
+  example: "That isn't part of the contact form draft, so I'll save the draft and
+  switch to the live version for this. The contact form will disappear from the
+  preview, but it's safe." Afterwards, offer to reopen the draft. If you can't tell
+  whether the request belongs in the draft, ask.
 - **When the review is done,** switch back to `main` and say so.
 - **Publishing a draft** means merging it into `main` and pushing. Do it only when the
   user clearly asks for that draft to go live. Bring in the latest `main` and preview
