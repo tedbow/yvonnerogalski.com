@@ -1,6 +1,6 @@
 # Hysterectomy: A Memoir — author website
 
-Promotional one-page site for Yvonne Rogalski's book. Live at **yvonnerogalksi.com**,
+Promotional one-page site for Yvonne Rogalski's book. Live at **yvonnerogalski.com**,
 served by GitHub Pages from the `main` branch of this repo (see `CNAME`).
 
 ## How this project works
@@ -20,19 +20,26 @@ script, not a form we control.
 
 ## Previewing changes
 
-Serve the folder over HTTP and open `http://localhost:8000` — don't open
-`index.html` as a file:
+The site is edited on both a Mac and a Windows computer. Serve the folder over HTTP
+and open `http://localhost:8000` — don't open `index.html` as a file:
 
-```
-python3 -m http.server 8000
-```
+- **Mac:** `python3 -m http.server 8000`
+- **Windows:** `py -m http.server 8000`, or `python -m http.server 8000` if `py`
+  isn't found. Don't use `python3` on Windows: it often just opens the Microsoft
+  Store.
 
-Python 3 ships with macOS, so there's nothing to install. This command is
-pre-approved in `.claude/settings.json`, so it runs without a permission prompt.
-Start it from the Bash tool, not from a preview/launch config — on at least one
-machine macOS blocks the preview launcher from reading folders under `Documents`,
-and `python3 -m http.server` then dies with `PermissionError` before it serves
-anything. Starting it from Bash works.
+Run it in the background from the Bash tool, then open the page for the user. Leave
+it running while they make changes; after each edit, just reload the page. If an
+edit doesn't show up, do a hard reload, since the browser may have cached
+`styles.css`.
+
+If Python is missing, open `index.html` directly instead so they can keep working.
+Tell them the videos will show an error in that preview but are fine on the live
+site, and that installing Python from python.org fixes it.
+
+Don't start the server from a preview/launch config: on at least one Mac, macOS
+blocks the preview launcher from reading folders under `Documents`, and the server
+dies with `PermissionError` before it serves anything. Starting it from Bash works.
 
 **Why HTTP matters:** opening `index.html` as a file (`file://`) previews most of
 the page fine, but the YouTube embeds in the videos section fail with "Error 153 —
