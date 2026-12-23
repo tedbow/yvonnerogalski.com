@@ -540,7 +540,7 @@ nav {
 
 .email-section {
   background: linear-gradient(135deg, var(--rust) 0%, var(--deep-rust) 100%);
-  padding: 7rem 6rem;
+  padding: 3rem 2rem;
   text-align: center;
   position: relative;
   overflow: hidden;
@@ -575,7 +575,7 @@ nav {
 .email-section .instagram-row {
   display: flex;
   justify-content: center;
-  margin: 0 0 1.4rem;
+  margin: 0 auto;
 }
 
 .email-section .instagram-link {
@@ -978,7 +978,6 @@ footer {
   .videos { padding: 4rem 2rem; }
   .videos-grid { grid-template-columns: 1fr; gap: 2rem; }
   .chapters-grid { grid-template-columns: 1fr; }
-  .email-section { padding: 5rem 2rem; }
   .author-section { grid-template-columns: 1fr; gap: 2rem; padding: 4rem 2rem; }
   .author-content { text-align: left; }
   .contact { padding: 4rem 2rem; }

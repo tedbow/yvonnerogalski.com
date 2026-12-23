@@ -1,7 +1,8 @@
 # Contact form and privacy page
 
 Adds a "Get in touch" form near the bottom of the page, a Contact link in the menu,
-and a privacy page.
+and a privacy page. Also removes the "Stay in the loop" email signup, with its menu link
+and "Get Notified" button. The Instagram button stays.
 
 ## Still to do
 
@@ -9,6 +10,8 @@ and a privacy page.
 
 - [ ] Check the privacy page, especially the promises about messages (waiting on
   Yvonne)
+- [ ] Remove the "Email updates" part of the privacy page and the mention of the email
+  list, now that the signup is gone (waiting on Yvonne's OK)
 
 **Connect the form**
 
