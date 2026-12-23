@@ -99,6 +99,13 @@ With a non-technical user, say "draft" and "live version", never "branch" or "me
 
 - **Know which version is open.** Check the current branch at the start of a session
   and before any edit or publish. If it's a draft, tell the user which one.
+- **Every draft has a `DRAFT.md`** in the repo root, on its own branch only, never on
+  `main`. In plain language it says what the draft changes, what is left to do, and
+  who it is waiting on. Create it with the draft and update it whenever those change.
+- **"What drafts do I have?"** Run `git fetch --prune`, then read each remote branch's
+  file with `git show origin/<branch>:DRAFT.md`, without switching. Give a short list:
+  what each draft is, what's left, and when it last changed. If a branch has no
+  `DRAFT.md`, describe it from its changes. Skip branches already merged into `main`.
 - **Opening a draft:** fetch, switch to its branch, pull, then show the preview. If
   there are unsaved changes, deal with those first and never discard them.
 - **Changing a draft:** commit and push to that branch. This saves the draft for
@@ -114,6 +121,13 @@ With a non-technical user, say "draft" and "live version", never "branch" or "me
 - **Publishing a draft** means merging it into `main` and pushing. Do it only when the
   user clearly asks for that draft to go live. Bring in the latest `main` and preview
   the result first. "Looks good" or "save it" is not a request to publish.
+  If `DRAFT.md` lists anything unfinished, say so before publishing. Delete `DRAFT.md`
+  on the draft as the last step before merging, so it never reaches `main`.
+- **After publishing a draft,** confirm the change is on the live site, then delete the
+  branch here and on GitHub. Check that it is fully merged first, and use
+  `git branch -d`, never `-D`. Its history stays in `main`.
+- **Abandoning a draft** deletes work for good. Do it only when the user asks for that
+  draft by name, after telling them what would be lost and getting a clear yes.
 
 ## Who you are working with
 
