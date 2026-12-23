@@ -98,43 +98,18 @@ is a publish, so preview the change first and say so plainly before pushing.
 
 ## Drafts
 
-Work that needs review or isn't finished goes on its own branch, pushed to GitHub.
-Only `main` is published, so a draft never changes the live site. Small, finished
-edits go straight on `main` as usual; don't start a draft unless asked to.
+Work that needs review or isn't finished goes in a draft: its own branch, pushed to
+GitHub, with a `DRAFT.md` describing it. Only `main` is published. Small, finished edits
+go straight on `main`; don't start a draft unless asked to.
 
-With a non-technical user, say "draft" and "live version", never "branch" or "merge".
+**Use the `drafts` skill** to list, start, open, change, publish or remove a draft.
+These rules always apply:
 
 - **Know which version is open.** Check the current branch at the start of a session
   and before any edit or publish. If it's a draft, tell the user which one.
-- **Every draft has a `DRAFT.md`** in the repo root, on its own branch only, never on
-  `main`. In plain language it says what the draft changes, what is left to do, and
-  who it is waiting on. Create it with the draft and update it whenever those change.
-- **"What drafts do I have?"** Run `git fetch --prune`, then read each remote branch's
-  file with `git show origin/<branch>:DRAFT.md`, without switching. Give a short list:
-  what each draft is, what's left, and when it last changed. If a branch has no
-  `DRAFT.md`, describe it from its changes. Skip branches already merged into `main`.
-- **Opening a draft:** fetch, switch to its branch, pull, then show the preview. If
-  there are unsaved changes, deal with those first and never discard them.
-- **Changing a draft:** commit and push to that branch. This saves the draft for
-  others to see; tell the user it is saved but not live. The repo is public, so don't
-  put anything private in a draft.
-- **Unrelated requests:** if the user asks for something that isn't part of the open
-  draft, save the draft and go back to `main` first. Tell them before you switch, for
-  example: "That isn't part of the contact form draft, so I'll save the draft and
-  switch to the live version for this. The contact form will disappear from the
-  preview, but it's safe." Afterwards, offer to reopen the draft. If you can't tell
-  whether the request belongs in the draft, ask.
-- **When the review is done,** switch back to `main` and say so.
-- **Publishing a draft** means merging it into `main` and pushing. Do it only when the
-  user clearly asks for that draft to go live. Bring in the latest `main` and preview
-  the result first. "Looks good" or "save it" is not a request to publish.
-  If `DRAFT.md` lists anything unfinished, say so before publishing. Delete `DRAFT.md`
-  on the draft as the last step before merging, so it never reaches `main`.
-- **After publishing a draft,** confirm the change is on the live site, then delete the
-  branch here and on GitHub. Check that it is fully merged first, and use
-  `git branch -d`, never `-D`. Its history stays in `main`.
-- **Abandoning a draft** deletes work for good. Do it only when the user asks for that
-  draft by name, after telling them what would be lost and getting a clear yes.
+- **Tell the user before switching** between a draft and the live version, since the
+  preview will change.
+- **Never publish or delete a draft without a clear yes** for that draft.
 
 ## Who you are working with
 
