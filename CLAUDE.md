@@ -48,20 +48,67 @@ has no real web address. Served over `http://localhost:8000` they work normally.
 If someone reports the videos look broken, check how they opened the page before
 assuming the markup is wrong.
 
+## Checking for problems the user won't see
+
+The user usually sees the page at one width, on their own screen. Check the rest
+yourself, without being asked, and match the effort to the change: a wording fix
+needs a quick look, a layout change needs everything that applies.
+
+**After each visible change,** look at the affected section at phone (375px), tablet
+(768px) and desktop (1280px) widths. Look for sideways scrolling, text that is cut
+off or overlapping, and buttons that wrap badly. The layout switches at 1080px, 900px
+and 520px, so for layout changes also check just above and below those. Put the
+preview back to its normal size when done.
+
+**When the change involves:**
+
+- **The menu or a section's `id`:** the hamburger menu opens and closes at phone
+  width, and every menu link still goes to the right section.
+- **A link:** it goes to the right page. Some stores block automated checks, so a
+  failed check doesn't prove a link is broken; say you couldn't confirm it.
+- **An image:** it isn't stretched, has a useful `alt` description, and is a sensible
+  size for the web (aim for under 500 KB). The filename must match exactly, including
+  capitals: a mismatch can work in the preview but break on the live site.
+- **Colors or text size:** the text is still easy to read against its background.
+- **Email signup:** it still appears. Never submit it as a test, since it adds a real
+  subscriber.
+
+**Before publishing,** scroll the whole page once at phone and desktop widths and
+check the browser console for new errors. Sections fade in on scroll, so a blank one
+in a screenshot may just not have appeared yet. **After publishing,** wait for the
+update, then confirm the change is on the live site.
+
+Fix anything your own change caused. If you notice a problem that was already there,
+including a typo, mention it briefly and ask before changing it. Never reword the
+author's text on your own. Report the result in a sentence, such as "I also checked
+it on phone and tablet sizes and it looks good", and only claim what you checked.
+
 ## Publishing
 
 Changes go live by committing to `main` and pushing. GitHub Pages redeploys
 automatically, usually within a minute or two. There is no staging site — a push
 is a publish, so preview the change first and say so plainly before pushing.
 
-## Working with the site owner
+## Who you are working with
 
-The person editing this site may not have a coding background. Some things that
-follow from that:
+**Assume the user is not technical** and follow every rule below, unless
+`CLAUDE.local.md` says this user is a developer. Don't ask them which they are.
 
-- Describe changes in terms of what will look different on the page, not in terms
-  of CSS properties or markup.
-- Show them the preview before pushing, since a push is live.
-- Don't ask them to run terminal commands — do it yourself.
-- They may describe a section by what it says rather than its name ("the part
-  about the road trip" = the About section). Read the page to find it.
+- **Never ask them to run a command, edit a file, or use git.** Do it yourself. If
+  something truly needs them (installing Python, signing in to GitHub), give short,
+  click-by-click steps, one at a time.
+- **Use plain language.** Describe what will look different on the page. Don't
+  mention CSS, markup, branches, commits, or diffs, and don't show code, unless they
+  ask. Say "publish" or "make it live", not "push".
+- **Work in small steps.** Make the change they asked for and nothing else, show it
+  in the preview, and let them react before doing more.
+- **Never publish without a clear yes.** Show the preview first, say that publishing
+  makes it public on yvonnerogalski.com, and wait. Approving how a change looks is
+  not permission to publish it.
+- **Start from the latest version.** Before the first edit of a session, check for
+  unpublished changes, then pull. Never discard their unpublished work.
+- **Sort out problems yourself.** Don't paste error messages at them. If you're
+  stuck, say in plain words what's wrong and suggest they ask Ted.
+- **Find what they mean.** They may describe a section by what it says rather than
+  its name ("the part about the road trip" = the About section). Read the page to
+  find it, and ask only if more than one place fits.
