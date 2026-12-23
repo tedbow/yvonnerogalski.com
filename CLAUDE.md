@@ -9,14 +9,18 @@ Plain static HTML and CSS. **There is no build step, no framework, and no packag
 manager** — don't add one, and don't run `npm install`. The two files that matter:
 
 - `index.html` — the whole page. Sections, in order: nav, hero (with retailer buy
-  links), pull quote, about the book, videos, review CTA, email signup, about the
-  author, footer. A small inline `<script>` at the bottom handles the mobile
+  links), pull quote, about the book, videos, review CTA, Instagram link, about the
+  author, contact form, footer. A small inline `<script>` at the bottom handles the mobile
   hamburger menu and the scroll-reveal animation.
 - `styles.css` — all styling. Colors live as CSS variables in `:root` at the top.
   Mobile layout is in the `@media (max-width: 900px)` block near the bottom.
 
-Images sit in the repo root. The email signup is an embedded Kit (ConvertKit)
-script, not a form we control.
+Images sit in the repo root.
+
+The contact form sends messages through Formspree (free plan, 50 a month). If its
+address in `index.html` still says `YOUR_FORM_ID`, it isn't connected: don't publish
+it. `privacy.html` describes what the form and embeds do with visitors'
+information, so update it, with the user's approval, if any of those change.
 
 ## Previewing changes
 
@@ -70,8 +74,8 @@ preview back to its normal size when done.
   size for the web (aim for under 500 KB). The filename must match exactly, including
   capitals: a mismatch can work in the preview but break on the live site.
 - **Colors or text size:** the text is still easy to read against its background.
-- **Email signup:** it still appears. Never submit it as a test, since it adds a real
-  subscriber.
+- **Contact form:** it still appears. Never send a test message unless the user asks,
+  since it emails the author and uses up the monthly limit.
 
 **Before publishing,** scroll the whole page once at phone and desktop widths and
 check the browser console for new errors. Sections fade in on scroll, so a blank one
