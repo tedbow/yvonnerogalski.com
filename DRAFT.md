@@ -8,7 +8,7 @@ and "Get Notified" button. The Instagram button stays.
 
 **Review the wording**
 
-- [ ] Check the privacy page, especially the promises about messages (waiting on
+- [x] Check the privacy page, especially the promises about messages (approved by
   Yvonne)
 
 **Connect the form**
