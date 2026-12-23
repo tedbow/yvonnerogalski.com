@@ -12,14 +12,14 @@ and a privacy page.
 
 **Connect the form**
 
-- [ ] Sign up at formspree.io with the email address where Yvonne wants to get
-  messages, and confirm that address. Don't give the password to Claude or put it in
-  this file.
-- [ ] Create a new form called "Website contact form", sent to that address.
-- [ ] Copy the form's address, which looks like `https://formspree.io/f/abcdwxyz`, and
+- [x] Sign up at formspree.io with the email address where Yvonne wants to get
+  messages. Don't give the password to Claude or put it in this file.
+- [ ] Check that Formspree shows that address as confirmed.
+- [x] Create a new form called "Website contact form", sent to that address.
+- [x] Copy the form's address, which looks like `https://formspree.io/f/abcdwxyz`, and
   give it to Claude.
-- [ ] Claude puts it in the draft in place of the `YOUR_FORM_ID` address, then sends
-  one test message from the preview, after getting a yes.
+- [x] Claude puts it in the draft in place of the `YOUR_FORM_ID` address.
+- [ ] Claude sends one test message from the preview, after getting a yes.
 - [ ] Check that the message arrives (look in spam too) and that the thank-you message
   appears on our own page. If Formspree shows a CAPTCHA page or an error, turn off
   reCAPTCHA in the form's settings and try again.
