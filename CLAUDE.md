@@ -89,6 +89,28 @@ Changes go live by committing to `main` and pushing. GitHub Pages redeploys
 automatically, usually within a minute or two. There is no staging site — a push
 is a publish, so preview the change first and say so plainly before pushing.
 
+## Drafts
+
+Work that needs review or isn't finished goes on its own branch, pushed to GitHub.
+Only `main` is published, so a draft never changes the live site. Small, finished
+edits go straight on `main` as usual; don't start a draft unless asked to.
+
+With a non-technical user, say "draft" and "live version", never "branch" or "merge".
+
+- **Know which version is open.** Check the current branch at the start of a session
+  and before any edit or publish. If it's a draft, tell the user which one.
+- **Opening a draft:** fetch, switch to its branch, pull, then show the preview. If
+  there are unsaved changes, deal with those first and never discard them.
+- **Changing a draft:** commit and push to that branch. This saves the draft for
+  others to see; tell the user it is saved but not live. The repo is public, so don't
+  put anything private in a draft.
+- **Unrelated requests:** if the user asks for something that isn't part of the open
+  draft, save the draft and go back to `main` first.
+- **When the review is done,** switch back to `main` and say so.
+- **Publishing a draft** means merging it into `main` and pushing. Do it only when the
+  user clearly asks for that draft to go live. Bring in the latest `main` and preview
+  the result first. "Looks good" or "save it" is not a request to publish.
+
 ## Who you are working with
 
 **Assume the user is not technical** and follow every rule below, unless
