@@ -248,6 +248,16 @@ nav {
   filter: drop-shadow(8px 16px 40px rgba(44,36,32,0.35));
 }
 
+.award-badge {
+  position: absolute;
+  top: 2.5%;
+  right: 4%;
+  width: 34%;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 6px 18px rgba(44,36,32,0.35);
+}
+
 .hero-blob {
   position: absolute;
   border-radius: 50%;
@@ -933,6 +943,7 @@ footer {
 @media (max-width: 1080px) {
   nav { padding: 1.25rem 2rem; }
   .nav-links { gap: 1.3rem; }
+  .book-cover-img { width: 300px; }
 }
 
 @media (max-width: 1000px) {
