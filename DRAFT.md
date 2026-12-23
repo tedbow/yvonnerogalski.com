@@ -10,8 +10,6 @@ and "Get Notified" button. The Instagram button stays.
 
 - [ ] Check the privacy page, especially the promises about messages (waiting on
   Yvonne)
-- [ ] Remove the "Email updates" part of the privacy page and the mention of the email
-  list, now that the signup is gone (waiting on Yvonne's OK)
 
 **Connect the form**
 
